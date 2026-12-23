@@ -16,3 +16,8 @@ add_item("Өшіргіш", 50, 0)
 add_item("Сызғыш", 80, -1)
 print(cart)
 print("Қалам жеңілдікпен:", item_total(cart[1]))
+
+def cart_total():
+    return sum(item_total(item) for item in cart)
+
+print("Жалпы сома:", cart_total())
